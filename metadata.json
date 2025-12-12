@@ -1,0 +1,7 @@
+{
+  "name": "OmniUnlock Web",
+  "description": "A professional-grade mobile technician dashboard powered by AI for device diagnostics, troubleshooting guides, and operation simulations.",
+  "requestFramePermissions": [
+    "usb"
+  ]
+}
